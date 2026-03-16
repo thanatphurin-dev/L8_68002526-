@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block title %}
+<title>ลงทะเบียน</title>
+{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-7 col-lg-6">
+        <div class="card shadow">
+            <div class="card-header bg-primary text-white text-center fw-bold fs-4">
+                แบบฟอร์มลงทะเบียนผู้ใช้งาน
+            </div>
+            <div class="card-body">
+                <form>
+                    <div class="mb-3">
+                        <label class="form-label">ชื่อ - นามสกุล</label>
+                        <input type="text" class="form-control" placeholder="กรอกชื่อและนามสกุล">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">อีเมล</label>
+                        <input type="email" class="form-control" placeholder="กรอกอีเมล">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">เบอร์โทรศัพท์</label>
+                        <input type="text" class="form-control" placeholder="กรอกเบอร์โทรศัพท์">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">ระดับชั้น</label>
+                        <select class="form-select">
+                            <option>ปี 1</option>
+                            <option>ปี 2</option>
+                            <option>ปี 3</option>
+                            <option>ปี 4</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-success">บันทึกข้อมูล</button>
+                    <button type="reset" class="btn btn-danger">ล้างข้อมูล</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
